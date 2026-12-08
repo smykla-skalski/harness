@@ -25,7 +25,7 @@ harness-daemon = { path = "../harness-daemon", version = "57.0.0", features = ["
 harness-remote-trust = { path = "../harness-remote-trust", version = "57.0.0", features = ["test-support"] }
 harness-testkit = { path = "../../testkit" }
 rcgen = { version = "=0.14.8", default-features = false, features = ["pem", "ring", "x509-parser"] }
-serde_json = "=1.0.151"
+serde_json = "=1.0.157"
 tempfile = "=3.27.0"
 
 [lints.clippy]
