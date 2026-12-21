@@ -14,7 +14,7 @@ harness-workspace = { path = "../harness-workspace", version = "57.0.0" }
 async-trait = "0.1.83"
 base64 = "0.23.0"
 chrono = { version = "0.4.44", features = ["serde"] }
-gix = { version = "0.86.0", features = [
+gix = { version = "0.90.0", features = [
     "progress-tree",
     "status",
     "worktree-mutation",
